@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: triangle-business-launch
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: TAVILY_API_KEY
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: RUNS_PER_HOUR
+        value: "6"
+      - key: CACHE_HOURS
+        value: "12"

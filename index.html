@@ -84,6 +84,7 @@
     <a data-b="hair salon" data-t="Cary">hair salon in Cary</a>
   </p>
 
+  <p class="examples" id="wait" hidden>A new checklist takes about a minute: it reads the official pages live.</p>
   <ul id="steps" aria-live="polite"></ul>
   <div id="error" role="alert" hidden></div>
 
@@ -95,13 +96,13 @@
     <div id="md"></div>
     <details><summary>Official pages read</summary><ul id="sources"></ul></details>
     <p class="note">Built from official government pages with Tavily, written by Claude.
-      Fees and rules change: confirm with each agency before you apply.</p>
+      Fees and rules change: confirm with each agency before you apply. This is not legal advice.</p>
   </article>
 </main>
 
 <script>
 const $ = (id) => document.getElementById(id);
-const LABELS = { search: "Search", extract: "Extract", list: "List", entity: "Entity", research: "Research", monitor: "Monitor", skip: "Skipped", claude: "Claude" };
+const LABELS = { search: "Search", extract: "Extract", list: "List", entity: "Entity", research: "Research", monitor: "Monitor", cache: "Saved", skip: "Skipped", claude: "Claude" };
 
 fetch("/api/towns").then(r => r.json()).then(({ towns }) => {
   $("town").innerHTML = towns.map(t => `<option>${t}</option>`).join("");
@@ -126,19 +127,19 @@ function start() {
   const business = $("business").value.trim();
   if (!business) { $("business").focus(); return; }
   $("go").disabled = true; $("go").textContent = "Working…";
-  $("steps").innerHTML = ""; $("error").hidden = true; $("result").hidden = true;
+  $("steps").innerHTML = ""; $("error").hidden = true; $("wait").hidden = false; $("result").hidden = true;
   const t0 = Date.now();
 
   const q = new URLSearchParams({ business, town: $("town").value });
   const es = new EventSource(`/api/run?${q}`);
-  const done = () => { es.close(); $("go").disabled = false; $("go").textContent = "Build my checklist";
+  const done = () => { es.close(); $("wait").hidden = true; $("go").disabled = false; $("go").textContent = "Build my checklist";
                        document.querySelectorAll("#steps li.active").forEach(li => li.classList.remove("active")); };
 
   es.addEventListener("step", (e) => { const d = JSON.parse(e.data); addStep(d.kind, d.text); });
   es.addEventListener("result", (e) => {
     const d = JSON.parse(e.data);
     $("title").textContent = d.title;
-    $("meta").textContent = `${d.sources.length} sources · ${d.backend} · ${Math.round((Date.now() - t0) / 1000)}s`;
+    $("meta").textContent = d.cached_at ? `${d.sources.length} sources · built ${d.cached_at} · ${d.backend}` : `${d.sources.length} sources · ${d.backend} · ${Math.round((Date.now() - t0) / 1000)}s`;
     $("skills").innerHTML = "";
     (d.skills || []).forEach(k => { const b = document.createElement("span"); b.textContent = "Tavily " + k; $("skills").appendChild(b); });
     const m = d.monitor || {}; const w = $("watch"); w.className = "watch"; w.innerHTML = "";

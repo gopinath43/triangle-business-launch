@@ -43,6 +43,18 @@ Sample outputs are in [`examples/`](examples/).
 | `server.py` | Small web server (standard library only), streams progress to the page |
 | `index.html` | The page |
 
+## Put it online (Render, free)
+
+1. Sign in at [render.com](https://render.com) with GitHub.
+2. **New → Blueprint**, pick this repo. Render reads `render.yaml`.
+3. Paste `TAVILY_API_KEY` and `ANTHROPIC_API_KEY` when asked, then **Apply**.
+4. In 2-3 minutes you get a public `https://…onrender.com` link.
+
+Built for public use: repeat questions (same business + town) load from a 12-hour cache at no cost,
+each visitor gets 6 new checklists an hour, at most 3 build at once, and `/healthz` is the health check.
+The free plan sleeps when idle (first visit takes ~30 s to wake) and its disk resets on redeploy,
+so cached checklists and monitor baselines start over.
+
 ## Limits
 
 - Four towns so far (Raleigh, Durham, Cary, Chapel Hill); each new town is one line in `launch.py`.
