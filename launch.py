@@ -155,11 +155,13 @@ def ask_claude(prompt: str) -> tuple[str, str]:
         model = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")
         resp = Anthropic().messages.create(
             model=model,
-            max_tokens=4096,
+            max_tokens=12000,
             system=SYSTEM_PROMPT,
             messages=[{"role": "user", "content": prompt}],
         )
         text = "".join(b.text for b in resp.content if b.type == "text")
+        if resp.stop_reason == "max_tokens":
+            text += "\n\n_(The checklist was cut short. Run it again or check the sources below.)_"
         return text.strip(), f"Anthropic API · {model}"
 
     if not shutil.which("claude"):
@@ -273,6 +275,78 @@ def build_prompt(business, town, sources, office=None, help_items=(), market=Non
     return "\n\n".join(parts)
 
 
+# ---------- link hygiene: every link shown to a user must point at a real, live page ----------
+BROWSER_UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+                            "(KHTML, like Gecko) Chrome/130 Safari/537.36"}
+URL_RE = r"https?://[^\s\)\]\>\"'|]+"
+
+
+def clean_url(url: str) -> str:
+    return url.replace("&amp%3B", "&").replace("%26amp%3B", "&").replace("&amp;", "&").rstrip(".,;:")
+
+
+def url_alive(url: str) -> bool:
+    """False only for links that are clearly broken. Government sites often answer 403 to
+    scripts but open fine in a browser, so 401/403/429 count as alive."""
+    import httpx
+    from urllib.parse import urlparse
+
+    host = urlparse(url).netloc
+    if not host or "@" in host or "." not in host:
+        return False
+    try:
+        with httpx.Client(follow_redirects=True, timeout=8, headers=BROWSER_UA) as c:
+            r = c.head(url)
+            if r.status_code >= 400 and r.status_code not in (401, 403, 429):
+                r = c.get(url)
+    except httpx.HTTPError:
+        return False
+    return r.status_code < 400 or r.status_code in (401, 403, 429)
+
+
+def live_urls(urls: list[str]) -> list[str]:
+    cleaned = list(dict.fromkeys(clean_url(u) for u in urls))
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        alive = list(pool.map(url_alive, cleaned))
+    return [u for u, ok in zip(cleaned, alive) if ok]
+
+
+def fix_links(markdown: str, allowed: list[str]) -> str:
+    """Keep only links to checked sources, repair URLs Claude cut short, show short labels."""
+    from urllib.parse import urlparse
+
+    def resolve(url: str) -> str | None:
+        url = clean_url(url)
+        if url in allowed:
+            return url
+        if len(url) > 15:
+            longer = [a for a in allowed if a.startswith(url)]
+            if longer:
+                return longer[0]
+        return None
+
+    def label(url: str) -> str:
+        return f"[{urlparse(url).netloc.removeprefix('www.')} ↗]({url})"
+
+    def md_link(m):  # [text](url)
+        url = resolve(m.group(2))
+        return f"[{m.group(1)}]({url})" if url else m.group(1)
+
+    def bracketed(m):  # [url]
+        url = resolve(m.group(1))
+        return label(url) if url else ""
+
+    def bare(m):  # url
+        url = resolve(m.group(0))
+        return label(url) if url else ""
+
+    markdown = re.sub(r"\[([^\]\n]+)\]\((" + URL_RE + r")\)", md_link, markdown)
+    markdown = re.sub(r"\[(" + URL_RE + r")\](?!\()", bracketed, markdown)
+    markdown = re.sub(r"\[(" + URL_RE + r")(?![\]\w/])", bracketed, markdown)  # unclosed [url
+    markdown = re.sub(r"(?<![\(\[])" + URL_RE, bare, markdown)
+    return re.sub(r"[ \t]+\n", "\n", markdown)
+
+
 def run(business: str, town: dict, log=_print) -> dict:
     """Search+Extract, List, Entity and Research in parallel -> Monitor -> Claude -> Markdown."""
     tavily = TavilyClient()
@@ -308,10 +382,14 @@ def run(business: str, town: dict, log=_print) -> dict:
                   f"{', the office profile' if office else ''}{' and the market brief' if market else ''}")
     answer, backend = ask_claude(build_prompt(business, town, sources, office, help_items, market))
 
+    log("check", "checking every cited link")
+    cited = [s["url"] for s in sources] + ([office["url"]] if office else []) \
+        + [h["url"] for h in help_items] + (market["sources"] if market else [])
+    all_urls = live_urls(cited)
+    answer = fix_links(answer, all_urls)
+
     skills = ["Search", "Extract", "Monitor"] + (["List"] if help_items else []) \
         + (["Entity"] if office else []) + (["Research"] if market else [])
-    all_urls = [s["url"] for s in sources] + ([office["url"]] if office else []) \
-        + [h["url"] for h in help_items] + (market["sources"] if market else [])
     header = f"# Opening a {business} in {town['name']}, NC\n\n"
     footer = "\n\n---\nSources read:\n" + "\n".join(f"- {u}" for u in dict.fromkeys(all_urls))
     footer += (f"\n\n_Generated {time.strftime('%Y-%m-%d')} with Tavily ({', '.join(skills)}) + {backend}. "

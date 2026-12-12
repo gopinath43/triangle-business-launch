@@ -107,7 +107,7 @@
 
 <script>
 const $ = (id) => document.getElementById(id);
-const LABELS = { search: "Search", extract: "Extract", list: "List", entity: "Entity", research: "Research", monitor: "Monitor", cache: "Saved", skip: "Skipped", claude: "Claude" };
+const LABELS = { search: "Search", extract: "Extract", list: "List", entity: "Entity", research: "Research", monitor: "Monitor", cache: "Saved", check: "Links", skip: "Skipped", claude: "Claude" };
 
 fetch("/api/towns").then(r => r.json()).then(({ towns }) => {
   $("town").innerHTML = towns.map(t => `<option>${t}</option>`).join("");
