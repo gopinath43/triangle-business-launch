@@ -162,8 +162,18 @@ class Handler(BaseHTTPRequestHandler):
             slots.release()
 
 
+def seed_examples() -> None:
+    """Copy bundled example results into the cache so the "Try" links load instantly."""
+    CACHE_DIR.mkdir(exist_ok=True)
+    for src in (Path(__file__).parent / "examples" / "cache").glob("*.json"):
+        dst = CACHE_DIR / src.name
+        if not dst.exists():
+            dst.write_bytes(src.read_bytes())
+
+
 def main() -> None:
     load_dotenv(find_dotenv(usecwd=True))
+    seed_examples()
     if not os.getenv("TAVILY_API_KEY"):
         sys.exit("TAVILY_API_KEY is missing (set it in .env or the host's environment)")
     server = ThreadingHTTPServer((HOST, PORT), Handler)

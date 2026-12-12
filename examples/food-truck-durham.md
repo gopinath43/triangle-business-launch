@@ -1,87 +1,70 @@
 # Opening a food truck in Durham, NC
 
-**Starting a food truck in Durham mostly runs through three agencies: the Durham County Health Department (plan review, inspection), the City of Durham Planning & Development Department (zoning, street vendor registration), and the NC Department of Revenue (sales tax).**
+**Starting a food truck in Durham means working with three agencies: the Durham County Health Department (plan review and inspection), the NC Department of Revenue (sales tax), and the Durham City-County Planning Department (zoning and the annual Food Truck Registration).**
 
 ## Your launch checklist
 
-1. **Register your business and get an EIN.** Register with the NC Secretary of State if you form an LLC or corporation. This must be done before a Home Occupation Permit application. The EIN is required for Durham street vendor registration. NC DOR requires an EIN for LLCs, partnerships and corporations, and generally for employers. Agencies: NC Secretary of State, IRS. [https://durhamnc.gov/4760/Home-Occupation-Permit] [https://www.ncdor.gov/taxes-forms/business-registration/prepare-register-your-business]
+1. **Register your business entity and get your ID numbers.** The NC Department of Revenue says a sole proprietor needs a Social Security Number and generally a FEIN. LLCs and partnerships need a FEIN. Corporations need a FEIN and, generally, an NC Secretary of State ID number. A FEIN is required if you will pay employees and register for withholding tax. Register with the NC Secretary of State first if you plan to use a home occupation permit (step 4). Agencies: NC Secretary of State, IRS, NCDOR. Cost and timing: not stated. [https://www.ncdor.gov/taxes-forms/business-registration/prepare-register-your-business] [https://durhamnc.gov/4760/Home-Occupation-Permit]
 
-2. **Register for NC sales and use tax.** You'll be selling at retail, so you must get a Certificate of Registration from NC DOR. Register online or with Form NC-BR by mail. There is no fee. Online applicants usually get an account number instantly, and the certificate is mailed within ten business days. Paper filings can take up to four weeks. If you hire staff, you'll also need to register for withholding tax. If you operate six or fewer months a year, you can ask to be a seasonal filer. Agency: NC DOR (1-877-252-3052). [https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-frequently-asked-questions] [https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-registration/who-should-register-sales-and-use-tax]
+2. **Register for sales and use tax with the NC Department of Revenue.** You must get a Certificate of Registration, and there is no fee. Register online or by mail with Form NC-BR. Online applicants usually get an account number instantly, and the certificate is mailed within ten business days. Paper filing can take up to four weeks. Have ready your start date, a description of the business, an estimate of monthly sales tax, your accounting method (cash or accrual), and your seasonal months if any. If you sell six or fewer months a year, you can register as a seasonal filer and skip off-season returns. [https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-frequently-asked-questions] [https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-registration/who-should-register-sales-and-use-tax]
 
-3. **Zoning paperwork for where your truck is based.** Agency: City of Durham Planning.
-   - *Home-based office:* get a Home Occupation Permit. You may park one commercial vehicle at home.
-   - *Office at a commissary or restaurant:* get a Business Verification Letter ($15.60 per the roadmap). Extra trucks must park elsewhere, possibly at the commissary if it has room.
-   - **Fee conflict:** The Startup Roadmap says the Home Occupation Permit costs $26.00. The city's permit page says $55 each plus a processing fee. The city page looks more current, but confirm before paying.
-   - The city page also says some in-city "no-impact" home businesses may not need the permit. Check whether yours qualifies.
+3. **Register for withholding tax if you will have employees.** The NC Department of Revenue asks for the date wages will first be paid and your estimated monthly withholding. Cost and timing: not stated. [https://www.ncdor.gov/taxes-forms/business-registration/prepare-register-your-business]
+
+4. **Set up your zoning "office" address with the Durham City-County Planning Department.** The roadmap gives two paths:
+   - **Office at home:** get a Home Occupation Permit. You may park one commercial vehicle at home.
+   - **Office at a commissary or restaurant:** get a Business Verification Letter, **$15.60** per letter. Any extra trucks in a fleet must be parked elsewhere.
+   - **Fee conflict:** the Home Occupation Permit costs **$26.00** in the Food Truck Startup Roadmap, but the City's permit page says **$55 each plus a processing fee**. The roadmap may be older, so confirm the current fee with Planning.
    - Sources: [https://www.durhamnc.gov/DocumentCenter/View/25299/DOEWD-FoodTruckStartupRoadmap-Final-DigitalPages] [https://durhamnc.gov/4760/Home-Occupation-Permit]
 
-4. **Health department plan review.** Agency: Durham County Health Department. Do each of the following:
-   - Review the county's mobile food unit requirements.
-   - Submit the Mobile Food Unit Plan Review Application ($75 fee).
+5. **Prepare your health department plan with Durham County Health Department.** The roadmap lists these items:
+   - Review the mobile food unit requirements and the NC Food Code Manual.
+   - Complete the Mobile Food Unit Plan Review Application (**$75** fee).
    - Make sure one employee is a certified food protection manager.
+   - Submit a monthly mobile unit operating schedule.
    - Complete the Shared Use Kitchen Agreement, which is a required part of your plan.
-   - Submit a monthly operating schedule.
-   - Call the Plan Review Specialist at (919) 560-7800 at least 5 but no more than 30 business days before your planned opening to schedule the permitting evaluation.
-   - Source: [https://www.durhamnc.gov/DocumentCenter/View/25299/DOEWD-FoodTruckStartupRoadmap-Final-DigitalPages]
 
-5. **Pass the inspection.** All NC food trucks must have permits and pass regular inspections. You'll need the resulting Health Inspection Certificate for the next step. Agencies: Durham County Health Department, NC DHHS. [https://www.dph.ncdhhs.gov/blog/2026/11/03/holiday-food-safety-know-where-your-prepared-meals-come]
+   Source: [https://www.durhamnc.gov/DocumentCenter/View/25299/DOEWD-FoodTruckStartupRoadmap-Final-DigitalPages]
 
-6. **Durham Street Vendor (food truck) Registration.** Apply through Planning & Development. You need your EIN and a current Health Inspection Certificate. The fee is $11 per truck or cart, paid through the city's payment portal before you submit the application. Applications aren't reviewed until payment is confirmed. Then check Durham City Code chapter 54, Article II for where in the right-of-way you may operate. Sources: [https://www.durhamnc.gov/4871/Street-Vendor-Registration]
+6. **Schedule your permitting evaluation and get inspected.** Call the Durham County Plan Review Specialist at (919) 560-7800 **at least 5 but not more than 30 business days** before your projected opening. NCDHHS states that all food trucks must have permits and pass regular inspections. [https://www.durhamnc.gov/DocumentCenter/View/25299/DOEWD-FoodTruckStartupRoadmap-Final-DigitalPages] [https://www.dph.ncdhhs.gov/blog/2026/11/03/holiday-food-safety-know-where-your-prepared-meals-come]
 
-7. **Renewals.**
-   - Street vendor registration renews every year, and each registration year starts July 1. Bring your current Health Inspection Certificate each time.
-   - Submit a health department operating schedule every month.
-   - File sales tax returns. Most filers file electronically.
-   - Sources: [https://www.durhamnc.gov/4871/Street-Vendor-Registration] [https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-frequently-asked-questions]
+7. **Apply for the Durham Food Truck Registration.** Use the Street Vendor Registration Form from the Planning Department, or pick it up at the Development Services Center on the ground floor of City Hall. Bring your Health Inspection Certificate. Then check the City Code of Ordinances for where in the right-of-way you may operate. The fee is not stated in the sources. [https://www.durhamnc.gov/DocumentCenter/View/25299/DOEWD-FoodTruckStartupRoadmap-Final-DigitalPages]
 
-## Who to call first
+8. **Keep up with renewals and filings.**
+   - The Food Truck Registration renews every year, with each registration starting July 1. You must show your Health Inspection Certificate each time you apply. [roadmap URL above]
+   - File your sales tax returns. Most are filed electronically, and new registrants are not automatically mailed paper returns. Monthly-with-prepayment filers must file Form E-500 and pay electronically. Call 1-877-252-3052 for a paper coupon booklet. [https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-frequently-asked-questions]
+   - Report any business address change on Form NC-AC. [same source]
 
-**Durham County Economic Development** (small business support is one of its three priorities)
-- Email: econdev@dconc.gov
-- Address: 201 E. Main Street, Fourth Floor, Durham, NC 27701
-- Phone and hours: not listed on the page provided
-- Source: https://dconc.gov/Economic-Development
-
-Two questions to ask:
-1. "I'm opening a food truck. Can you point me to the right person at City-County Planning to confirm whether I need a Home Occupation Permit or a Business Verification Letter, and the current fee?"
-2. "Which of your small
+## Who to call
 
 ---
 Sources read:
-- https://www.durhamnc.gov/DocumentCenter/View/25299/DOEWD-FoodTruckStartupRoadmap-Final-DigitalPages
 - https://www.ncdor.gov/taxes-forms/business-registration/prepare-register-your-business
 - https://www.dph.ncdhhs.gov/blog/2026/11/03/holiday-food-safety-know-where-your-prepared-meals-come
-- https://www.durhamnc.gov/4871/Street-Vendor-Registration
+- https://www.durhamnc.gov/DocumentCenter/View/25299/DOEWD-FoodTruckStartupRoadmap-Final-DigitalPages
 - https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-frequently-asked-questions
-- https://www.ncagr.gov/divisions/food-drug-protection/food-program/food/starting-food-business
+- https://www.ncagr.gov/divisions/marketing/ptfm-vendor-guidelines/download?attachment=
 - https://durhamnc.gov/4760/Home-Occupation-Permit
 - https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-registration/who-should-register-sales-and-use-tax
-- https://www.deq.nc.gov/fillable-food-trucks-application-382022pdf/download?attachment=
 - https://dconc.gov/Economic-Development
-- https://sbtdc.org
-- https://www.score.org/nc/chapel-hill-durham
+- https://www.ncsbc.net/center.aspx?center=75180
+- https://www.ncsbc.net/center.aspx?center=75180&amp%3Bsubloc=9
 - https://access.sbtdc.org/center.aspx?center=42005&subloc=1
-- https://www.nccommunitycolleges.edu/businesses/small-business-center-network
-- https://sbtdc.org/locations/durham
+- https://sbtdc.org/become-a-client
+- https://sbtdc.org/blog/assisting-small-businesses-access-capital-across-north-carolina
+- http://www.dconc.gov/Economic-Development/Small-Business-Support-and-Programming
 - https://www.durhamnc.gov/462/Durham-Small-Business-Collaboration
-- https://www.durhamnc.gov/462/Small-Business-Advisory-Committee
-- https://www.durhamnc.gov/DocumentCenter/View/25302/DOEWD-VehicleSales-Final-DigitalPages
-- https://runpitstop.com/blog/food-truck-permits-north-carolina
-- https://foodtrailersmarketplace.com/us/north-carolina
-- https://roaminghunger.com/durham-nc/food-truck-catering
+- https://www.durhamnc.gov/ArchiveCenter/ViewFile/Item/4272
+- https://roaminghunger.com/food-trucks/raleigh-durham-nc
 - https://www.cbs17.com/news/local-news/durham-county-news/downtown-durhams-first-permanent-food-truck-park-opens-as-seasoned-vendors-team-up
-- https://www.wral.com/lifestyles/food/foodie-news-standard-food-expands-durham-food-truck-rodeo-july-2026
-- https://www.yahoo.com/news/articles/durham-food-drink-shake-closing-160000107.html
-- https://events.grindkit.app/events/durham-nc/durham-central-park-food-truck-rodeo-94251e21
+- https://roaminghunger.com/durham-nc/food-truck-catering
+- https://roaminghunger.com/blog/19899/raleigh-durham-food-truck-rentals
+- https://rdufta.org/Catering-Costs-2025
 - https://www.wral.com/lifestyles/food/foodienews-insomniacookies-durhamfoodtruckrodeo-may-2026
-- https://threebestrated.com/food-trucks-in-durham-nc
-- https://www.mmmmenu.app/blog/food-truck-menu-ideas
-- https://www.discoverdurham.com/events/food-truck-fridays
-- https://www.facebook.com/RaleighFoodTrucks
-- https://worldpopulationreview.com/us-counties/north-carolina/durham-county
-- https://downtowndurham.com/event/summer-food-truck-rodeo-at-durham-central-park
-- https://durhamcentralpark.org/events/food-truck-rodeo-info
-- https://getvendorloop.com/food-truck-events/north-carolina
-- https://durhamcentralpark.org/events/food-truck-rodeo-info/food-truck-rodeo-application
+- https://runpitstop.com/blog/food-truck-permits-north-carolina
+- https://mediahub.unc.edu/food-trucks-in-the-triangle
+- https://heydurham.com/news/true-flavors-diner-closes-in-south-durham
+- https://events.grindkit.app/events/durham-nc/durham-central-park-food-truck-rodeo-94251e21
+- https://www.wral.com/lifestyles/food/foodie-news-standard-food-expands-durham-food-truck-rodeo-july-2026
+- https://indyweek.com/best-of-the-triangle/indys-best-of-the-triangle-2026-durham-county-winners
 
 _Generated 2026-12-12 with Tavily (Search, Extract, Monitor, List, Entity, Research) + Anthropic API · claude-sonnet-5-5. Verify with each agency before applying._

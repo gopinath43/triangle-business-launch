@@ -1,44 +1,28 @@
 # Opening a hair salon in Cary, NC
 
-**Opening a hair salon in Cary mostly involves the NC Department of Revenue (tax registration), the state cosmetic art licensing board (licenses and salon inspections), and the Town of Cary (zoning, building permits, and any local business license).**
+**To open a hair salon in Cary, the agencies that matter most are the NC Department of Revenue (state tax registration), the Town of Cary (zoning and building permits), and the state cosmetic art licensing board (salon and stylist licenses).**
 
 ## Your launch checklist
 
-1. **Pick your business structure and get your ID numbers.**
-   - Agencies: NC Secretary of State (if you form a corporation) and the IRS (for a federal employer ID number, or FEIN).
-   - A sole proprietor needs a Social Security number and generally needs an FEIN. An LLC or partnership needs an FEIN. A corporation needs an FEIN and generally a Secretary of State ID number.
-   - If you will have employees, you need an FEIN to register for wage withholding.
-   - Costs and timing for these IDs are not in the sources. [https://www.ncdor.gov/taxes-forms/business-registration/prepare-register-your-business]
+1. **Pick a business structure and gather your ID numbers.** A sole proprietor needs a Social Security number and generally a FEIN. An LLC, partnership or LLP needs a FEIN. A corporation generally needs a NC Secretary of State ID number and requires a FEIN. A FEIN is required if you will pay employees (withholding tax). Agencies: NC Department of Revenue, IRS, NC Secretary of State. [https://www.ncdor.gov/taxes-forms/business-registration/prepare-register-your-business]
 
-2. **Register with the NC Department of Revenue (NCDOR).**
-   - Register online or by mail with Form NC-BR. Have ready your business name, address, phone, the date sales or wages begin, and an estimate of monthly sales tax and withholding.
-   - The sales tax Certificate of Registration has no fee. Online applicants usually get an account number instantly, and the certificate arrives by mail within ten business days. Paper filings can take up to four weeks.
-   - The registration asks what items and services you sell. Check with NCDOR (1-877-252-3052) about which of your services and retail products are taxable, because these sources don't say. [https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-frequently-asked-questions]
+2. **Register with the NC Department of Revenue.** Register for sales and use tax, which you would need if you sell retail products. Register for withholding tax if you will have employees. There is no fee for a sales tax Certificate of Registration. Online registrants usually get their account number instantly and the certificate by mail within ten business days. Paper registration can take up to four weeks. [https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-frequently-asked-questions]
 
-3. **Get licensed with the state cosmetic art board.**
-   - Agency: the state cosmetic art licensing board, referred to only as "the Board" in the rules.
-   - Cosmetologists need at least 1,000 hours of training at an approved cosmetic art school before they can sit for the written exam. They must pass the practical exam before getting a license.
-   - The salon itself also needs a shop license.
-   - License fees and processing times are not in the sources. [https://www.oah.nc.gov/media/18156/download?attachment=]
+3. **Ask about a Cary business or privilege license.** Wake County tells businesses to contact their town for these requirements. Contact the Town of Cary at 919-469-4000. The sources do not say whether Cary requires one for salons. [https://www.wake.gov/doing-business/municipal-requirements]
 
-4. **Settle zoning and your location with the Town of Cary.**
-   - **Leased commercial space:** Cary's Development Liaison Service helps small businesses through plans, permits and approvals. Apply for a Commercial Building Permit before any construction or renovation, inside or outside. The application needs a building code summary, a to-scale floor plan showing rooms, bathrooms and exits, and an overall building plan. Fees and timing are not stated. [https://www.carync.gov/business-development/starting-a-business]
-   - **Home salon:**
-     - Cary splits home businesses into Type I and Type II. Type I is administrative work for services rendered off-site and needs no permit. A hair salon serves clients on-site, so it likely isn't Type I, but the sources don't say which type applies.
-     - A Type II home business needs an Accessory Use Permit, filed through Cary's IDT online system. The fee is $100, and Cary says it processes complete submissions within two weeks.
-     - Your HOA can prohibit a home business even if Cary allows it.
-     - The state's cosmetic art rules also set penalties for using a salon as living quarters and for not having a separate entrance to the shop. Ask the Board and Cary whether a home salon can meet these rules. [https://www.carync.gov/connect-engage/town-departments-offices/planning-and-development-services/faq/home-occupation] [https://www.oah.nc.gov/media/18156/download?attachment=]
+4. **Handle zoning and building approvals for your location.**
+   - **Commercial space:** Cary requires a Commercial Building Permit after your development plans are approved and before any construction or renovation, inside or outside. The application needs a Building Code Summary, a to-scale floor plan showing each room, restrooms, doors, exits and reception area, and an overall building plan. Cary's development liaisons can guide small businesses through this. [https://www.carync.gov/business-development/starting-a-business]
+   - **Home-based salon:** Cary's home occupation rules say Type I (no permit) covers only off-site administrative support work, so a salon would not qualify. The page excerpt did not describe Type II. It does state a $100 processing fee for an Accessory Use Permit, processed within two weeks of a complete submission through Cary's IDT online system. I can't confirm that this permit is the one a salon would need. Your HOA can also prohibit a home business even if Cary allows it. [https://www.carync.gov/connect-engage/town-departments-offices/planning-and-development-services/faq/home-occupation]
+   - The state salon rules list a separate entrance to the shop as a requirement, with a presumptive civil penalty for not having one. They also penalize using a salon as living, dining or sleeping quarters. Both matter for a home salon. [https://www.oah.nc.gov/media/18156/download?attachment=]
 
-5. **Ask Cary about a local business or privilege license.** Wake County directs you to your town for these requirements. Cary's number on that page is 919-469-4000. Cost and timing are not stated. [https://www.wake.gov/doing-business/municipal-requirements]
+5. **Get your state cosmetic art licenses and prepare for inspection.** The state rules cover licensing of beauty salons and require a shop license. Cosmetologist candidates need at least 1,000 hours at an approved cosmetic art school before the written exam. A salon must let the state inspector in after an appointment is made. If the inspector is twice unable to inspect, the Board may suspend or revoke the license or refuse to renew it. License fees were not in the material. [https://www.oah.nc.gov/media/18156/download?attachment=]
+   - *Source note:* this is a rule document ("readopted as published... with changes"), not a current licensing page. Confirm current rules and fees with the board.
 
-6. **Prepare for inspections.**
-   - You must let a state board inspector into your salon after they make an appointment. If the inspector is twice unable to inspect, the Board may start proceedings to revoke or suspend your salon license or refuse to renew it. [https://www.oah.nc.gov/media/18156/download?attachment=]
-   - Building inspections go with the Commercial Building Permit. The Cary page says Wake County Environmental Services (the Health Department) reviews only certain projects, and the examples it gives are food service and day care. It doesn't say whether a salon is reviewed. Ask Cary. [https://www.carync.gov/business-development/starting-a-business]
+6. **Keep licenses and tax filings current.** The state's presumptive civil penalties are:
 
-7. **Keep licenses and tax filings current.**
-   - Presumptive state penalties for operating a shop with an expired license are $100, $250, then $500 for the 1st, 2nd and 3rd offenses.
-   - Practicing with an expired license costs $50, $100, then $250.
-   - Re-opening a shop closed more than
+   | Violation | 1st offense | 2nd offense | 3rd offense |
+   |---|---|---|---|
+   | Operating a shop with an expired license | $100 |
 
 ---
 Sources read:
@@ -60,20 +44,15 @@ Sources read:
 - https://www.ncsbc.net/center.aspx?center=75540&amp%3Bsubloc=19
 - https://www.carync.gov/mayor-council/boards-commissions-committees/council-committees/economic-development-committee/economic-development-action-plan/executive-summary
 - https://www.carync.gov/business-development/starting-a-business/chambers-of-commerce/cary-chamber-of-commerce
-- https://secretoptimizer.com/seo-for-salons-cary
-- https://carydaily.com/population
-- https://americainnumbers.com/states/north-carolina/cities/cary
-- https://booksy.com/en-us/s/hair-salon/27093_cary
+- https://www.bestprosintown.com/nc/cary/hair-salons
 - https://artisanhaircary.com/pages/service-menu
+- https://www.cutsrclips.com/cary/services-pricing
 - https://www.trinitisalon.com/cut-style-pricing
+- https://www.facebook.com/fb-answers/haircut-prices-near-cary
+- https://www.twistedscizzorsonline.com/salon-services
 - https://hoodline.com/2026/11/hair-cuttery-picks-raleigh-durham-cary-chapel-hill-spots-for-first-triangle-salons
-- https://wisevoter.com/world/us/nc/2026/11/10/hair-cuttery-north-carolina-salon-expansion
-- https://m.yelp.com/biz/the-refinery-salon-cary-2
+- https://www.yahoo.com/news/articles/national-hair-salon-chain-opening-185909833.html
+- https://carydaily.com/population
 - https://velarionrecords.com/county/nc/wake/812112
-- https://salonrenter.com/city/cary
-- https://phenixsalonsuitesfranchising.com/phenix-salon-suites-cary-announces-new-ownership
-- https://baselocal.com/nc/cary/best/beauty
-- https://www.facebook.com/therefinerysaloncarync/posts/dear-guests-of-the-refinery-salon-after-18-years-in-business-and-5-incredible-ye/1144503647677360
-- https://thinksalonjobs.com/cary
 
 _Generated 2026-12-12 with Tavily (Search, Extract, Monitor, List, Entity, Research) + Anthropic API · claude-sonnet-5-5. Verify with each agency before applying._
