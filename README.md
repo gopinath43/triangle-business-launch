@@ -9,6 +9,8 @@ Each site covers only its own part, so people miss steps or pay the wrong fee.
 Type what you're opening and where, and in about a minute you get one ordered checklist
 with a source for every step, who to call first, free local help, and a look at the local market.
 
+**Demo video (1:43):** [demo/demo.mp4](demo/demo.mp4)
+
 ## How it works
 
 | Step | What it does |
