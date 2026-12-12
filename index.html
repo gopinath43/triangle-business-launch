@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Main Street · Open a business in the Triangle</title>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
+<style>
+  :root {
+    --bg: #f7f5f0; --card: #ffffff; --ink: #1d2330; --muted: #5f6675;
+    --line: #e3dfd5; --accent: #1f5f8b; --accent-ink: #ffffff; --ok: #2f7d4f; --warn: #a0522d;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14171c; --card: #1c2027; --ink: #e8e6e1; --muted: #9aa1ad;
+            --line: #2d323b; --accent: #6aa9d8; --accent-ink: #0f1419; --ok: #6cc28f; --warn: #e09a6c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .lede { color: var(--muted); margin: 0 0 28px; max-width: 60ch; }
+  form { display: grid; grid-template-columns: 1fr 200px auto; gap: 10px;
+         background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+  label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--muted); }
+  input, select { font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line);
+                  border-radius: 8px; padding: 10px 12px; }
+  input:focus, select:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  button { align-self: end; font: inherit; font-weight: 600; border: 0; border-radius: 8px;
+           padding: 11px 20px; background: var(--accent); color: var(--accent-ink); cursor: pointer; }
+  button:disabled { opacity: .55; cursor: wait; }
+  .examples { margin: 10px 2px 0; font-size: 14px; color: var(--muted); }
+  .examples a { color: var(--accent); cursor: pointer; text-decoration: underline; text-underline-offset: 2px; margin-right: 10px; }
+  #steps { list-style: none; margin: 24px 0 0; padding: 0; font-size: 14px; }
+  #steps li { display: flex; gap: 10px; padding: 5px 0; color: var(--muted); }
+  #steps .tag { flex: 0 0 64px; font-weight: 600; color: var(--accent); text-transform: uppercase;
+                font-size: 11px; letter-spacing: .05em; padding-top: 2px; }
+  #steps .skip .tag { color: var(--warn); }
+  #steps li.active::after { content: "…"; }
+  #error { margin-top: 20px; padding: 12px 14px; border-radius: 8px; border: 1px solid var(--warn); color: var(--warn); }
+  article { margin-top: 28px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 28px 32px; }
+  article h2 { font-size: 22px; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: 13px; margin-bottom: 18px; }
+  #md h1, #md h2 { font-size: 19px; margin: 26px 0 8px; }
+  #md h3 { font-size: 16px; margin: 20px 0 6px; }
+  #md a { color: var(--accent); word-break: break-all; }
+  #md li { margin: 3px 0; }
+  #md code { font-size: 13px; }
+  .skills { display: flex; flex-wrap: wrap; gap: 6px; margin: -6px 0 16px; }
+  .skills span { font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 99px;
+                 border: 1px solid var(--line); color: var(--accent); }
+  .watch { font-size: 14px; padding: 10px 14px; border-radius: 8px; background: var(--bg);
+           border-left: 3px solid var(--accent); margin-bottom: 8px; }
+  .watch.alert { border-left-color: var(--warn); }
+  .watch ul { margin: 6px 0 0; padding-left: 18px; }
+  .watch a { color: var(--accent); word-break: break-all; }
+  details { margin-top: 24px; border-top: 1px solid var(--line); padding-top: 14px; font-size: 14px; }
+  details a { color: var(--accent); word-break: break-all; }
+  .note { color: var(--muted); font-size: 13px; margin-top: 14px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 640px) { form { grid-template-columns: 1fr; } article { padding: 20px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Open a business in the Triangle</h1>
+  <p class="lede">Tell us what you're starting and where. We read the official city, county and
+    North Carolina pages for you and turn them into one ordered checklist, with a source for every step,
+    the free local help, who to call first, and a quick look at the local market.</p>
+
+  <form id="form">
+    <label>What are you opening?
+      <input id="business" required maxlength="80" placeholder="e.g. food truck, home bakery, hair salon">
+    </label>
+    <label>Town
+      <select id="town"></select>
+    </label>
+    <button id="go" type="submit">Build my checklist</button>
+  </form>
+  <p class="examples">Try:
+    <a data-b="food truck" data-t="Durham">food truck in Durham</a>
+    <a data-b="home bakery" data-t="Raleigh">home bakery in Raleigh</a>
+    <a data-b="hair salon" data-t="Cary">hair salon in Cary</a>
+  </p>
+
+  <ul id="steps" aria-live="polite"></ul>
+  <div id="error" role="alert" hidden></div>
+
+  <article id="result" hidden>
+    <h2 id="title"></h2>
+    <div class="meta" id="meta"></div>
+    <div class="skills" id="skills"></div>
+    <div class="watch" id="watch"></div>
+    <div id="md"></div>
+    <details><summary>Official pages read</summary><ul id="sources"></ul></details>
+    <p class="note">Built from official government pages with Tavily, written by Claude.
+      Fees and rules change: confirm with each agency before you apply.</p>
+  </article>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const LABELS = { search: "Search", extract: "Extract", list: "List", entity: "Entity", research: "Research", monitor: "Monitor", skip: "Skipped", claude: "Claude" };
+
+fetch("/api/towns").then(r => r.json()).then(({ towns }) => {
+  $("town").innerHTML = towns.map(t => `<option>${t}</option>`).join("");
+});
+
+document.querySelectorAll(".examples a").forEach(a => a.addEventListener("click", () => {
+  $("business").value = a.dataset.b; $("town").value = a.dataset.t; start();
+}));
+$("form").addEventListener("submit", (e) => { e.preventDefault(); start(); });
+
+function addStep(kind, text) {
+  document.querySelectorAll("#steps li.active").forEach(li => li.classList.remove("active"));
+  const li = document.createElement("li");
+  li.className = kind === "skip" ? "skip" : "active";
+  li.innerHTML = `<span class="tag"></span><span></span>`;
+  li.children[0].textContent = LABELS[kind] || kind;
+  li.children[1].textContent = text;
+  $("steps").appendChild(li);
+}
+
+function start() {
+  const business = $("business").value.trim();
+  if (!business) { $("business").focus(); return; }
+  $("go").disabled = true; $("go").textContent = "Working…";
+  $("steps").innerHTML = ""; $("error").hidden = true; $("result").hidden = true;
+  const t0 = Date.now();
+
+  const q = new URLSearchParams({ business, town: $("town").value });
+  const es = new EventSource(`/api/run?${q}`);
+  const done = () => { es.close(); $("go").disabled = false; $("go").textContent = "Build my checklist";
+                       document.querySelectorAll("#steps li.active").forEach(li => li.classList.remove("active")); };
+
+  es.addEventListener("step", (e) => { const d = JSON.parse(e.data); addStep(d.kind, d.text); });
+  es.addEventListener("result", (e) => {
+    const d = JSON.parse(e.data);
+    $("title").textContent = d.title;
+    $("meta").textContent = `${d.sources.length} sources · ${d.backend} · ${Math.round((Date.now() - t0) / 1000)}s`;
+    $("skills").innerHTML = "";
+    (d.skills || []).forEach(k => { const b = document.createElement("span"); b.textContent = "Tavily " + k; $("skills").appendChild(b); });
+    const m = d.monitor || {}; const w = $("watch"); w.className = "watch"; w.innerHTML = "";
+    const head = document.createElement("div"); w.appendChild(head);
+    if (m.first_run) {
+      head.textContent = `Monitor: now watching ${m.watched} official pages. Run this again later to see what changed.`;
+    } else {
+      const moved = (m.changed || []).length + (m.new || []).length;
+      head.textContent = moved
+        ? `Monitor: ${m.changed.length} page(s) changed and ${m.new.length} new since your last check (${m.last_checked}). Re-read these before you apply:`
+        : `Monitor: no changes on the ${m.watched} official pages since your last check (${m.last_checked}).`;
+      if (moved) { w.classList.add("alert"); const ul = document.createElement("ul");
+        [...m.changed.map(u => ["changed", u]), ...m.new.map(u => ["new", u])].forEach(([tag, u]) => {
+          const li = document.createElement("li"); const a = document.createElement("a");
+          a.href = u; a.textContent = u; a.target = "_blank"; li.append(tag + ": ", a); ul.appendChild(li); });
+        w.appendChild(ul); }
+    }
+    $("md").innerHTML = DOMPurify.sanitize(marked.parse(d.markdown));
+    $("md").querySelectorAll("a").forEach(a => { a.target = "_blank"; a.rel = "noopener"; });
+    $("sources").innerHTML = "";
+    d.sources.forEach(u => { const li = document.createElement("li"); const a = document.createElement("a");
+      a.href = u; a.textContent = u; a.target = "_blank"; a.rel = "noopener"; li.appendChild(a); $("sources").appendChild(li); });
+    $("result").hidden = false; done();
+    $("result").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  es.addEventListener("failure", (e) => { $("error").textContent = JSON.parse(e.data).message; $("error").hidden = false; done(); });
+  es.onerror = () => { if (!$("go").disabled) return; $("error").textContent = "Lost the connection to the server."; $("error").hidden = false; done(); };
+}
+</script>
+</body>
+</html>
